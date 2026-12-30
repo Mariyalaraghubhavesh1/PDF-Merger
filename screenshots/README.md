@@ -1,1 +1,1 @@
-Add genuine screenshots of the running application here. Suggested: home.png, workflow.png, result.png.
+Add genuine screenshots captured from the running app here. Suggested: upload list, merge completion, and download control.

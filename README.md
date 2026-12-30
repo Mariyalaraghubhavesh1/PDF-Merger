@@ -1,16 +1,35 @@
 # PDF Merger
 
-Merge PDF documents in selected order with validation and download.
+A lightweight Streamlit tool for combining multiple PDF files in the exact order you select.
 
-## Install
+## Features
+- Upload two or more PDFs
+- Review filenames and merge order
+- Validate unreadable or encrypted inputs
+- Download the merged PDF
+
+## Run locally
 ```bash
 python -m venv .venv
+# Windows: .venv\Scripts\activate
+# macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
 ## Tests
-Run `pytest -q`. Add genuine app screenshots to `screenshots/` after running locally. This repository includes GitHub Actions CI and a Render Blueprint. For Render use build command `pip install -r requirements.txt` and start command `streamlit run app.py --server.address 0.0.0.0 --server.port $PORT`. Use sample data and review outputs before relying on them.
+```bash
+pytest -q
+```
+
+## Screenshots
+Add genuine screenshots from your running app to `screenshots/`.
+
+## Deployment
+A Render Blueprint is included. Deploy only after reviewing the service settings and approving the deployment in your Render account.
+
+## Stack
+Python · Streamlit · pypdf · pytest
 
 ## License
 MIT
