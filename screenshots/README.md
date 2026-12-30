@@ -1,0 +1,1 @@
+Add genuine screenshots of the running application here. Suggested: home.png, workflow.png, result.png.
